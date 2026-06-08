@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS/stilo1.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <header class="header-juanito">
+            <h1>PÁGINA DE BENJAMIN VIRI</h1>
+        </header>
+
+        <div class="cuerpo-sitio">
+            <nav class="menu-lateral">
+                <h2>MENU</h2>
+                <ul>
+                    <li><a href="index.html">Página Principal</a></li>
+                    <li><a href="Pags/pag1.html" target="pantalla">2 HTML</a></li>
+                    <li><a href="Pags/pag2.html" target="pantalla">3 CSS</a></li>
+                    <li><a href="Pags/pag3.html" target="pantalla">4 JAVASCRIPT</a></li>
+                    <li><a href="Pags/pag4.html" target="pantalla">5 JAVASCRIPT</a></li>
+                    <li><a href="Pags/pag5.html" target="pantalla">6 CLIMA</a></li>
+                </ul>
+            </nav>
+            <main class="contenido-central">
+                <iframe name="pantalla" id="miIframe" src="about:blank" title="Contenido"></iframe>
+            </main>
+        </div>
+
+        <footer class="footer-juanito">
+            <h3><center>Desarrolado por: Benjamin Jose Viri Juchani UMSA-2026</center></h3>
+        </footer>
+    </div>
+
+    <script>
+        const iframe = document.getElementById('miIframe');
+        const bienvenida = document.getElementById('texto-bienvenida');
+        
+        iframe.addEventListener('load', function() {
+            // En cuanto el iframe cargue una página real (diferente de vacía), borramos el texto de bienvenida
+            if (iframe.contentWindow.location.href !== "about:blank" && iframe.contentWindow.location.pathname !== "/") {
+                bienvenida.style.opacity = "0";
+                bienvenida.style.pointerEvents = "none";
+                bienvenida.style.display = "none"; // Esto lo elimina del espacio por completo
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+body {
+    background-color: #404983;
+    font-family: Arial, sans-serif;
+    margin: 5px;
+}
+.bg-paginas {
+    background-color: #c9c3c3;
+    padding: 15px;
+}
+
+/* Contenedor del index.html */
+.contenedor-principal {
+    border: 5px solid #000000; /* Marco rojo exterior */
+    padding: 10px;
+    background-color: #c9c3c3;
+}
+
+/* Encabezado */
+.header-juanito {
+    border: 3px solid #4b4953;
+    text-align: center;
+    color: #ffffff; /* Letras azules */
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+/* Cuerpo distribuido */
+.cuerpo-sitio {
+    display: flex;
+    gap: 15px;
+    min-height: 400px;
+}
+
+/* Menú lateral izquierdo */
+.menu-lateral {
+    width: 25%;
+    border: 3px solid #000000;
+    padding: 10px;
+}
+.menu-lateral h2 {
+    text-align: center;
+    margin-top: 0;
+}
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+}
+.menu-lateral ul li {
+    background-color: #D3D3D3; /* Cajas grises para el menú */
+    margin: 8px 0;
+    border: 2px solid #000;
+}
+.menu-lateral ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: rgb(27, 27, 27);
+    font-weight: bold;
+}
+
+/* Contenido de la derecha */
+.contenido-central {
+    width: 100%;
+    border: 3px solid #000000;
+    position: relative;
+    background-color: #ffffff;
+}
+.contenido-central iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.bienvenida-inicio {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+/* Pie de página */
+.footer-juanito {
+    border: 3px solid #000000;
+    margin-top: 10px;
+    padding: 5px;
+    background-color: #888888;
+}
+
+/* === ESTILOS PAGINA 2: FIGURAS CSS === */
+.cuadrícula-figuras {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    border: 2px solid rgb(0, 0, 0);
+    padding: 15px;
+    max-width: 500px;
+}
+.caja-figura {
+    border: 1px solid black;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+/* Bandera Horizontal (Bolivia) */
+.bandera-bolivia { width: 120px; height: 80px; }
+.bandera-bolivia .rojo { background: red; height: 33.3%; }
+.bandera-bolivia .amarillo { background: yellow; height: 33.3%; }
+.bandera-bolivia .verde { background: green; height: 33.4%; }
+
+/* Rectángulos concéntricos */
+.rectangulo-azul { width: 100px; height: 60px; background: blue; padding: 15px; box-sizing: border-box;}
+.rectangulo-naranja { width: 100%; height: 100%; background: orange; border: 2px solid cyan;}
+
+/* Bandera Vertical */
+.bandera-vertical { width: 120px; height: 80px; display: flex; }
+.v-rojo { background: red; width: 33.3%; }
+.v-amarillo { background: yellow; width: 33.3%; }
+.v-verde { background: green; width: 33.4%; }
+
+/* Círculos concéntricos */
+.circulo-negro { width: 80px; height: 80px; background: black; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.circulo-gris { width: 30px; height: 30px; background: #888; border-radius: 50%; border: 3px solid white;}
+
+/* === ESTILOS PAGINA 3 Y 4: FORMS === */
+.contenedor-formulario, .contenedor-conversor {
+    border: 3px solid rgb(0, 0, 0);
+    padding: 20px;
+    max-width: 400px;
+    background-color: #ffffff;
+}
+.campo-form input {
+    width: 90%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 2px solid purple;
+}
+.contenedor-formulario button {
+    background-color: #888;
+    color: white;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+.fila-calc {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.barra-resultado {
+    background-color: #e53535;
+    min-width: 150px;
+    height: 25px;
+    border: 1px solid black;
+    padding-left: 5px;
+    display: flex;
+    align-items: center;
+}
+#seccion-lista{
+    display: flex;
+    margin: 3px;
+    padding: 3px;
+    width: 50px;
+    
+}

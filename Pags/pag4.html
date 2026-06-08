@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../CSS/stilo1.css">
+</head>
+<body class="bg-paginas">
+    <h2>JAVASCRIPT</h2>
+
+    <div class="contenedor-conversor">
+        <h3>CONVERSOR DE BASES</h3>
+        
+        <label>BASE ORIGEN:</label>
+        <select id="baseOrigen">
+            <option value="10">Decimal (10)</option>
+            <option value="2">Binario (2)</option>
+            <option value="16">Hexadecimal (16)</option>
+        </select>
+
+        <br><br>
+        <label>NÚMERO:</label>
+        <input type="text" id="numeroInput" placeholder="Introduce el número">
+
+        <br><br>
+        <label>Base destino:</label>
+        <select id="baseDestino">
+            <option value="2">Binario (2)</option>
+            <option value="10">Decimal (10)</option>
+            <option value="16">Hexadecimal (16)</option>
+        </select>
+
+        <br><br>
+        <div class="fila-calc">
+            <button onclick="convertirBases()">CALC</button>
+            <div id="resultadoCalculo" class="barra-resultado"></div>
+        </div>
+    </div>
+
+    <script>
+        function convertirBases() {
+            let numStr = document.getElementById('numeroInput').value.trim();
+            let desde = parseInt(document.getElementById('baseOrigen').value);
+            let hacia = parseInt(document.getElementById('baseDestino').value);
+            let resDiv = document.getElementById('resultadoCalculo');
+
+            if(numStr === "") {
+                resDiv.innerHTML = "Introduce un número";
+                return;
+            }
+
+            try {
+                // Convertimos el número actual a decimal primero
+                let decimal = parseInt(numStr, desde);
+                if (isNaN(decimal)) {
+                    resDiv.innerHTML = "Número inválido para la base origen";
+                    return;
+                }
+                // Convertimos de decimal a la base destino
+                let resultado = decimal.toString(hacia).toUpperCase();
+                resDiv.innerHTML = "Resultado: " + resultado;
+            } catch (e) {
+                resDiv.innerHTML = "Error en la conversión";
+            }
+        }
+    </script>
+</body>
+</html>

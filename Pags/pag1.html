@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../CSS/stilo1.css">
+</head>
+<body class="bg-paginas">
+    <h2>HTML con menú interno</h2>
+    
+    <p>Enlaces internos: 3</p>
+    <ul>
+        <li><a href="#seccion-tabla">Ir a Tabla</a></li>
+        <li><a href="#seccion-lista">Ir a Lista</a></li>
+        <li><a href="#seccion-img">Ir a Imagen ficticia</a></li>
+    </ul>
+
+    <hr>
+
+    <section id="seccion-tabla">
+        <h3>Tabla de Datos</h3>
+        <table border="1" style="width:100%; border-collapse: collapse; text-align: center;">
+            <tr><th>Elemento</th><th>Descripción</th></tr>
+            <tr><td>Tablas</td><td>Estructuras de datos</td></tr>
+            <tr><td>Imágenes</td><td>Contenido visual</td></tr>
+        </table>
+    </section>
+
+    <br><br>
+
+    <section id="seccion-lista">
+        <div>
+            <h3>Lista desordenada</h3>
+            <ul>
+                <li>Item A</li>
+                <li>Item B</li>
+                <li>Item C</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Lista Ordenada</h3>
+            <ol>
+                <li>Item D</li>
+                <li>Item E</li>
+                <li>Item F</li>
+            </ol>
+        </div>
+    </section>
+
+    <br><br>
+
+    <section id="seccion-img">
+        <h3>Espacio de Imagen (Representación)</h3>
+        <div style="width: 150px; height: 100px; background-color: #ccc; display: flex; align-items: center; justify-content: center;">
+            <img src="../Img/img1.png" alt="imagen" width="180px" height="100px"> 
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../CSS/stilo1.css">
+</head>
+<body class="bg-paginas">
+    <h2>JAVASCRIPT (Formulario)</h2>
+    
+    <div class="contenedor-formulario">
+        <h3>FORUMLARIO</h3>
+        <form id="miFormulario">
+            <div class="campo-form">
+                <input type="text" id="campo1" placeholder="Dato 1">
+            </div>
+            <div class="campo-form">
+                <input type="text" id="campo2" placeholder="Dato 2">
+            </div>
+            <div class="campo-form">
+                <input type="text" id="campo3" placeholder="Dato 3">
+            </div>
+            <button type="button" onclick="validarCampos()">BOTON</button>
+        </form>
+        <p id="mensaje-error" style="color: red; margin-top: 10px; font-weight: bold;"></p>
+    </div>
+
+    <script>
+        function validarCampos() {
+            let c1 = document.getElementById('campo1').value.trim();
+            let c2 = document.getElementById('campo2').value.trim();
+            let c3 = document.getElementById('campo3').value.trim();
+            let mensaje = document.getElementById('mensaje-error');
+
+            if(c1 === "" || c2 === "" || c3 === "") {
+                mensaje.innerHTML = "Todos los campos deben estar llenos.";
+                mensaje.style.color = "red";
+            } else {
+                mensaje.innerHTML = "Validación exitosa! Todos los campos están llenos.";
+                mensaje.style.color = "green";
+            }
+        }
+    </script>
+</body>
+</html>
